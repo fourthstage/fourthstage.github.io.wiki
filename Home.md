@@ -1,1 +1,3 @@
-Welcome to the fourthstage.github.io wiki!
+Welcome to the fourthstage.school wiki!
+
+The worlds first teacher-less virtual reality school. 
